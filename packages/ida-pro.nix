@@ -24,12 +24,12 @@ let
 in
 pkgs.stdenv.mkDerivation rec {
   pname = "ida-pro";
-  version = "9.2.250908";
+  version = "9.5.261026";
 
   src = pkgs.requireFile {
-    name = "ida-pro_92_x64linux.run";
+    name = "ida-pro_95_x64linux.run";
     url = "https://my.hex-rays.com/";
-    sha256 = "aadd0f8ae972b84f94f2a974834abf1619f3bd933b3b4d8275f9c50008d05ae1";
+    sha256 = "f8bbc7904ab7ab1b864bbaa698374396d52afacd3c39403db6dff2d0cf355075";
   };
 
   desktopItem = pkgs.makeDesktopItem {
